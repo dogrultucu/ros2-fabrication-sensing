@@ -1,0 +1,46 @@
+Panels: []
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/MarkerArray
+      Enabled: true
+      Name: Fabrication simulation
+      Topic:
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+        Value: /fabrication_markers
+      Value: true
+  Enabled: true
+  Global Options:
+    Background Color: 24; 28; 35
+    Fixed Frame: fabrication_demo
+    Frame Rate: 30
+  Name: root
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/FocusCamera
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 0.72
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0.16
+      Name: Current View
+      Near Clip Distance: 0.01
+      Pitch: 0.54
+      Target Frame: <Fixed Frame>
+      Value: Orbit (rviz)
+      Yaw: 0.92
+    Saved: ~
+Window Geometry:
+  Height: 730
+  Hide Left Dock: true
+  Hide Right Dock: true
+  Width: 950
+  X: 920
+  Y: 40
